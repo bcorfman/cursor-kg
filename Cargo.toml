@@ -81,7 +81,7 @@ futures-util = "0.3"
 lru = "0.12"
 
 # Menu Bar App
-tray-item = "0.8.0"
+tray-item = { version = "0.10.0", features = ["ksni"] }
 
 # Miscellaneous
 indexmap = { version = "2.0", features = ["serde"] }
